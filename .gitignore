@@ -1,0 +1,7 @@
+# Dépôt public : on ne publie que les fichiers du site.
+# Les PDF bonus et documents de travail restent en local.
+*
+!.gitignore
+!index.html
+!livre.webp
+!auteur.webp
